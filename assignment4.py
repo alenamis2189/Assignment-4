@@ -1,5 +1,3 @@
-# fmt: off
-
 def sssp(s, G):
     n: int = len(G)                         # Shortcut to size of graph
     no_edge = G[0][0]                       # Shortcut to absence of edge
